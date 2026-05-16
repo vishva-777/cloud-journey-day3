@@ -1,0 +1,7 @@
+ERROR: server crashed at 10.00
+INFO: server started at 10:05
+ERROR: database connection failed
+INFO: user vishva logged in
+WARNING: memory usage high
+ERROR: timeout after 30 seconds
+INFO: backup completed successfully
